@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "pricing-motor"
+version = "0.1.0"
+description = ""
+authors = ["GaborB01"]
+readme = "README.md"
+packages = [{include = "pricing_motor", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
