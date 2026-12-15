@@ -10,6 +10,11 @@ packages = [{include = "pricing_motor", from = "src"}]
 python = "^3.12"
 
 
+[tool.poetry.group.dev.dependencies]
+pytest = "^9.2.0"
+ruff = "^0.17.7"
+mypy = "^2.4.1"
+
 [build-system]
 requires = ["poetry-core"]
 build-backend = "poetry.core.masonry.api"
